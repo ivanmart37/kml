@@ -1,0 +1,2162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+    <kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2">
+    <Document>
+        <name>Voo sobre LTR RJSTAD5STGR1</name>
+        <open>1</open>
+        <Placemark>
+        <name>LTR RJSTAD5STGR1</name>
+        <styleUrl>#lineStyle</styleUrl>
+        <LineString><tessellate>1</tessellate><coordinates>-43.264998288071745,-22.928024214097967,50 -43.26550001063266,-22.929199156416995,50 -43.26702759218004,-22.93011185296654,50 -43.27092325139399,-22.92903362527478,50 -43.273030215756904,-22.928451925376613,50 -43.27727155657364,-22.927282093725797,50 -43.279585171181154,-22.92676409239037,50 -43.28475248461297,-22.925637578240806,50 -43.29223342343209,-22.92273881339148,50 -43.296044777553256,-22.921158091305326,50 -43.30082845466321,-22.91714674400012,50 -43.30493822283354,-22.913718590913977,50 -43.308724220209186,-22.91201825131242,50 -43.31095708076422,-22.91179631392033,50 -43.315424085566846,-22.911341746620348,50 -43.32319366296822,-22.910542557472617,50 -43.32871978238914,-22.90826344645632,50 -43.33323442664792,-22.906520955537598,50 -43.338118238962615,-22.906888374688958,50 -43.34081899242328,-22.90708401231018,50 -43.34678030876843,-22.91101945695746,50 -43.3517071135543,-22.91191071199623,50 -43.35489108158607,-22.910536762008494,50 -43.36288176402327,-22.907081452940155,50 -43.368575122800635,-22.9041848572473,50 -43.374210248289714,-22.903380189276838,50 -43.37812686430092,-22.903394061390657,50 -43.38514769501467,-22.903418661136637,50 -43.389242289741546,-22.90343995917738,50 -43.39349871417021,-22.90344742813746,50 -43.40155207835299,-22.903753196717034,50 -43.40642626521941,-22.90394370841822,50 -43.415186146288306,-22.90426190807302,50 -43.4226952481899,-22.90374499130584,50 -43.42523501995839,-22.903567076254518,50 -43.4330168890078,-22.903561699203827,50 -43.434990103208065,-22.903564517645613,50 -43.441619108557816,-22.904056931463842,50 -43.44383585064172,-22.90408453901578,50 -43.455942054958655,-22.901298366434293,50 -43.459246594867864,-22.900520201436965,50 -43.4636448165675,-22.900546212611488,50 -43.46712582422608,-22.90055393908705,50 -43.47283554671466,-22.90057839949872,50 -43.47785092089597,-22.900594502042118,50 -43.48280641697369,-22.900612785075616,50 -43.49326593840792,-22.90269328037662,50 -43.50007298894866,-22.901870896636968,50 -43.50416324660934,-22.898110970590633,50 -43.50817019990047,-22.89443614230057,50 -43.509855546272995,-22.892976054388402,50 -43.51531772540863,-22.888973526245138,50 -43.517348468617996,-22.887482729715035,50 -43.519213823898745,-22.88610902469357,50 -43.520866545256766,-22.881211380356994,50 -43.52086171501549,-22.879264669229727,50 -43.52087523286388,-22.876238147126617,50 -43.52088827191024,-22.8696407459931,50 -43.52088698013286,-22.86759077909939,50 -43.52184518879192,-22.86217431324265,50 -43.522775850612796,-22.856874313431916,50 -43.52365194427173,-22.851960330300674,50 -43.52617190998483,-22.847767517213995,50 -43.527812007318175,-22.84505056700702,50 -43.530163000824665,-22.841149410487127,50 -43.53235568602526,-22.837512864462358,50 -43.5356170870379,-22.832095595195447,50 -43.5369420212336,-22.829893513258554,50 -43.53726409960232,-22.822942617617052,50 -43.535273135590344,-22.816001184170915,50 -43.53410312934012,-22.811856726722322,50 -43.532645718792836,-22.80675524396896,50 -43.53127147607119,-22.801920694585487,50 -43.530829976566935,-22.800377333346898,50 -43.53073642780986,-22.79901568202759,50 -43.53105667810697,-22.794957468724885,50 -43.53119079208732,-22.79154156069966,50 -43.531356938194065,-22.787588191140383,50 -43.531477238780276,-22.784665167572314,50 -43.53165044295021,-22.78046734194984,50 -43.53179023518146,-22.777127493165878,50 -43.53196882744648,-22.772801458423782,50 -43.53213936721326,-22.768631273951698,50 -43.53228376600529,-22.765168216416694,50 -43.53242787194654,-22.76155782649877,50 -43.53256394874578,-22.758272961624293,50 -43.52840813203567,-22.753997716094545,50 -43.52569774414358,-22.751209263299657,50 -43.524679926875535,-22.75015890567633,50 -43.52124255937346,-22.746629911679157,50 -43.52025927514155,-22.74339188150023,50 -43.51933613581288,-22.740360346065234,50 -43.517944417265696,-22.736222760605678,50 -43.514569159282374,-22.73198334049581,50 -43.51221175899127,-22.73017652261154,50 -43.508587821286156,-22.727412598199443,50 -43.50657059412854,-22.725877554426145,50 -43.50300511698549,-22.72314779126179,50 -43.49723321940114,-22.717351109263625,50 -43.495650123765834,-22.715754325398304,50 -43.493800023675256,-22.713893756027463,50 -43.489884689559965,-22.70998040619974,50 -43.488133814680715,-22.70693276058476,50 -43.48546327874957,-22.702270382443032,50 -43.48410159717055,-22.699650271262936,50 -43.481722671448615,-22.6951301653996,50 -43.47818862456073,-22.68838192670777,50 -43.47753488459586,-22.68529669016281,50 -43.47688408481692,-22.68220083472561,50 -43.47641991093657,-22.679984968078013,50 -43.4754791277974,-22.67551350448983,50 -43.47410645533086,-22.668999933353366,50 -43.47563470702146,-22.666940058707443,50 -43.476208897574644,-22.6668196093295,50</coordinates></LineString>
+        </Placemark>
+        <Style id="lineStyle"><LineStyle><color>ff00ff00</color><width>4</width></LineStyle></Style>
+        <gx:Tour>
+        <name>Iniciar Voo 3D</name>
+        <gx:Playlist>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.264998288071745</longitude>
+                <latitude>-22.928024214097967</latitude>
+                <altitude>250</altitude>
+                <heading>201.4686510137295</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.26550001063266</longitude>
+                <latitude>-22.929199156416995</latitude>
+                <altitude>250</altitude>
+                <heading>237.0266567558818</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.26702759218004</longitude>
+                <latitude>-22.93011185296654</latitude>
+                <altitude>250</altitude>
+                <heading>286.72595520806436</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.27092325139399</longitude>
+                <latitude>-22.92903362527478</latitude>
+                <altitude>250</altitude>
+                <heading>286.6866950598415</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.273030215756904</longitude>
+                <latitude>-22.928451925376613</latitude>
+                <altitude>250</altitude>
+                <heading>286.6708849318314</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.27727155657364</longitude>
+                <latitude>-22.927282093725797</latitude>
+                <altitude>250</altitude>
+                <heading>283.66293895969255</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.279585171181154</longitude>
+                <latitude>-22.92676409239037</latitude>
+                <altitude>250</altitude>
+                <heading>283.3161250129275</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.28475248461297</longitude>
+                <latitude>-22.925637578240806</latitude>
+                <altitude>250</altitude>
+                <heading>292.81573189997823</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.29223342343209</longitude>
+                <latitude>-22.92273881339148</latitude>
+                <altitude>250</altitude>
+                <heading>294.2411740113025</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.296044777553256</longitude>
+                <latitude>-22.921158091305326</latitude>
+                <altitude>250</altitude>
+                <heading>312.3144841272258</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.30082845466321</longitude>
+                <latitude>-22.91714674400012</latitude>
+                <altitude>250</altitude>
+                <heading>312.16376935158326</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.30493822283354</longitude>
+                <latitude>-22.913718590913977</latitude>
+                <altitude>250</altitude>
+                <heading>295.99238940319145</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.308724220209186</longitude>
+                <latitude>-22.91201825131242</latitude>
+                <altitude>250</altitude>
+                <heading>276.1584962659273</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.31095708076422</longitude>
+                <latitude>-22.91179631392033</latitude>
+                <altitude>250</altitude>
+                <heading>276.30342951051745</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.315424085566846</longitude>
+                <latitude>-22.911341746620348</latitude>
+                <altitude>250</altitude>
+                <heading>276.37036216561756</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.32319366296822</longitude>
+                <latitude>-22.910542557472617</latitude>
+                <altitude>250</altitude>
+                <heading>294.1190133177263</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.32871978238914</longitude>
+                <latitude>-22.90826344645632</latitude>
+                <altitude>250</altitude>
+                <heading>292.73325630031036</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.33323442664792</longitude>
+                <latitude>-22.906520955537598</latitude>
+                <altitude>250</altitude>
+                <heading>265.32990827386027</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.338118238962615</longitude>
+                <latitude>-22.906888374688958</latitude>
+                <altitude>250</altitude>
+                <heading>265.50299589819315</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.34081899242328</longitude>
+                <latitude>-22.90708401231018</latitude>
+                <altitude>250</altitude>
+                <heading>234.3699096208427</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.34678030876843</longitude>
+                <latitude>-22.91101945695746</latitude>
+                <altitude>250</altitude>
+                <heading>258.8879550935126</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.3517071135543</longitude>
+                <latitude>-22.91191071199623</latitude>
+                <altitude>250</altitude>
+                <heading>295.1015342278504</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.35489108158607</longitude>
+                <latitude>-22.910536762008494</latitude>
+                <altitude>250</altitude>
+                <heading>295.14589128536903</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.36288176402327</longitude>
+                <latitude>-22.907081452940155</latitude>
+                <altitude>250</altitude>
+                <heading>298.91161523138305</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.368575122800635</longitude>
+                <latitude>-22.9041848572473</latitude>
+                <altitude>250</altitude>
+                <heading>278.8105648030255</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.374210248289714</longitude>
+                <latitude>-22.903380189276838</latitude>
+                <altitude>250</altitude>
+                <heading>269.778937138003</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.37812686430092</longitude>
+                <latitude>-22.903394061390657</latitude>
+                <altitude>250</altitude>
+                <heading>269.7806990546716</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.38514769501467</longitude>
+                <latitude>-22.903418661136637</latitude>
+                <altitude>250</altitude>
+                <heading>269.67567612384505</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.389242289741546</longitude>
+                <latitude>-22.90343995917738</latitude>
+                <altitude>250</altitude>
+                <heading>269.89002738425614</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.39349871417021</longitude>
+                <latitude>-22.90344742813746</latitude>
+                <altitude>250</altitude>
+                <heading>267.63818904830447</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.40155207835299</longitude>
+                <latitude>-22.903753196717034</latitude>
+                <altitude>250</altitude>
+                <heading>267.56938339978296</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.40642626521941</longitude>
+                <latitude>-22.90394370841822</latitude>
+                <altitude>250</altitude>
+                <heading>267.7400805432794</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.415186146288306</longitude>
+                <latitude>-22.90426190807302</latitude>
+                <altitude>250</altitude>
+                <heading>274.2723418928391</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.4226952481899</longitude>
+                <latitude>-22.90374499130584</latitude>
+                <altitude>250</altitude>
+                <heading>274.3483132604398</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.42523501995839</longitude>
+                <latitude>-22.903567076254518</latitude>
+                <altitude>250</altitude>
+                <heading>270.041463812825</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.4330168890078</longitude>
+                <latitude>-22.903561699203827</latitude>
+                <altitude>250</altitude>
+                <heading>269.91077338547876</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.434990103208065</longitude>
+                <latitude>-22.903564517645613</latitude>
+                <altitude>250</altitude>
+                <heading>265.3883915683639</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.441619108557816</longitude>
+                <latitude>-22.904056931463842</latitude>
+                <altitude>250</altitude>
+                <heading>269.22497327467295</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.44383585064172</longitude>
+                <latitude>-22.90408453901578</latitude>
+                <altitude>250</altitude>
+                <heading>284.02524734695896</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.455942054958655</longitude>
+                <latitude>-22.901298366434293</latitude>
+                <altitude>250</altitude>
+                <heading>284.3389460868623</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.459246594867864</longitude>
+                <latitude>-22.900520201436965</latitude>
+                <altitude>250</altitude>
+                <heading>269.63130830615205</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.4636448165675</longitude>
+                <latitude>-22.900546212611488</latitude>
+                <altitude>250</altitude>
+                <heading>269.86126745204814</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.46712582422608</longitude>
+                <latitude>-22.90055393908705</latitude>
+                <altitude>250</altitude>
+                <heading>269.73243459918683</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47283554671466</longitude>
+                <latitude>-22.90057839949872</latitude>
+                <altitude>250</altitude>
+                <heading>269.7993293362205</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47785092089597</longitude>
+                <latitude>-22.900594502042118</latitude>
+                <altitude>250</altitude>
+                <heading>269.7695603315026</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.48280641697369</longitude>
+                <latitude>-22.900612785075616</latitude>
+                <altitude>250</altitude>
+                <heading>257.8131586246004</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.49326593840792</longitude>
+                <latitude>-22.90269328037662</latitude>
+                <altitude>250</altitude>
+                <heading>277.4705007889522</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.50007298894866</longitude>
+                <latitude>-22.901870896636968</latitude>
+                <altitude>250</altitude>
+                <heading>314.9386199504083</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.50416324660934</longitude>
+                <latitude>-22.898110970590633</latitude>
+                <altitude>250</altitude>
+                <heading>314.87150049989566</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.50817019990047</longitude>
+                <latitude>-22.89443614230057</latitude>
+                <altitude>250</altitude>
+                <heading>313.2410267914244</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.509855546272995</longitude>
+                <latitude>-22.892976054388402</latitude>
+                <altitude>250</altitude>
+                <heading>308.4981225486837</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.51531772540863</longitude>
+                <latitude>-22.888973526245138</latitude>
+                <altitude>250</altitude>
+                <heading>308.5493265369068</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.517348468617996</longitude>
+                <latitude>-22.887482729715035</latitude>
+                <altitude>250</altitude>
+                <heading>308.6370920482342</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.519213823898745</longitude>
+                <latitude>-22.88610902469357</latitude>
+                <altitude>250</altitude>
+                <heading>342.7295451675702</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.520866545256766</longitude>
+                <latitude>-22.881211380356994</latitude>
+                <altitude>250</altitude>
+                <heading>0.13097927919494623</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52086171501549</longitude>
+                <latitude>-22.879264669229727</latitude>
+                <altitude>250</altitude>
+                <heading>359.76421998593486</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52087523286388</longitude>
+                <latitude>-22.876238147126617</latitude>
+                <altitude>250</altitude>
+                <heading>359.895662776615</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52088827191024</longitude>
+                <latitude>-22.8696407459931</latitude>
+                <altitude>250</altitude>
+                <heading>0.033267039076463334</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52088698013286</longitude>
+                <latitude>-22.86759077909939</latitude>
+                <altitude>250</altitude>
+                <heading>350.7416864725557</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52184518879192</longitude>
+                <latitude>-22.86217431324265</latitude>
+                <altitude>250</altitude>
+                <heading>350.80872035932697</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.522775850612796</longitude>
+                <latitude>-22.856874313431916</latitude>
+                <altitude>250</altitude>
+                <heading>350.67008104025183</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52365194427173</longitude>
+                <latitude>-22.851960330300674</latitude>
+                <altitude>250</altitude>
+                <heading>331.01939107824404</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52617190998483</longitude>
+                <latitude>-22.847767517213995</latitude>
+                <altitude>250</altitude>
+                <heading>330.9126454502425</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.527812007318175</longitude>
+                <latitude>-22.84505056700702</latitude>
+                <altitude>250</altitude>
+                <heading>330.9528055629223</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.530163000824665</longitude>
+                <latitude>-22.841149410487127</latitude>
+                <altitude>250</altitude>
+                <heading>330.939329097035</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53235568602526</longitude>
+                <latitude>-22.837512864462358</latitude>
+                <altitude>250</altitude>
+                <heading>330.97545886883285</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.5356170870379</longitude>
+                <latitude>-22.832095595195447</latitude>
+                <altitude>250</altitude>
+                <heading>330.9898690132697</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.5369420212336</longitude>
+                <latitude>-22.829893513258554</latitude>
+                <altitude>250</altitude>
+                <heading>357.55447046654456</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53726409960232</longitude>
+                <latitude>-22.822942617617052</latitude>
+                <altitude>250</altitude>
+                <heading>14.809090615668765</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.535273135590344</longitude>
+                <latitude>-22.816001184170915</latitude>
+                <altitude>250</altitude>
+                <heading>14.586309876099278</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53410312934012</longitude>
+                <latitude>-22.811856726722322</latitude>
+                <altitude>250</altitude>
+                <heading>14.753780117096198</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.532645718792836</longitude>
+                <latitude>-22.80675524396896</latitude>
+                <altitude>250</altitude>
+                <heading>14.683667344523542</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53127147607119</longitude>
+                <latitude>-22.801920694585487</latitude>
+                <altitude>250</altitude>
+                <heading>14.773190732302453</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.530829976566935</longitude>
+                <latitude>-22.800377333346898</latitude>
+                <altitude>250</altitude>
+                <heading>3.6239705333528036</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53073642780986</longitude>
+                <latitude>-22.79901568202759</latitude>
+                <altitude>250</altitude>
+                <heading>355.8390220082018</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53105667810697</longitude>
+                <latitude>-22.794957468724885</latitude>
+                <altitude>250</altitude>
+                <heading>357.92702355259496</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53119079208732</longitude>
+                <latitude>-22.79154156069966</latitude>
+                <altitude>250</altitude>
+                <heading>357.78111803858644</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.531356938194065</longitude>
+                <latitude>-22.787588191140383</latitude>
+                <altitude>250</altitude>
+                <heading>357.82697330067634</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.531477238780276</longitude>
+                <latitude>-22.784665167572314</latitude>
+                <altitude>250</altitude>
+                <heading>357.8214081034373</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53165044295021</longitude>
+                <latitude>-22.78046734194984</latitude>
+                <altitude>250</altitude>
+                <heading>357.78994692685416</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53179023518146</longitude>
+                <latitude>-22.777127493165878</latitude>
+                <altitude>250</altitude>
+                <heading>357.8200892088809</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53196882744648</longitude>
+                <latitude>-22.772801458423782</latitude>
+                <altitude>250</altitude>
+                <heading>357.84049779123274</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53213936721326</longitude>
+                <latitude>-22.768631273951698</latitude>
+                <altitude>250</altitude>
+                <heading>357.79813863792344</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53228376600529</longitude>
+                <latitude>-22.765168216416694</latitude>
+                <altitude>250</altitude>
+                <heading>357.89213275979324</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53242787194654</longitude>
+                <latitude>-22.76155782649877</latitude>
+                <altitude>250</altitude>
+                <heading>357.81235234487</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.53256394874578</longitude>
+                <latitude>-22.758272961624293</latitude>
+                <altitude>250</altitude>
+                <heading>41.87382389883771</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52840813203567</longitude>
+                <latitude>-22.753997716094545</latitude>
+                <altitude>250</altitude>
+                <heading>41.87249883164293</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52569774414358</longitude>
+                <latitude>-22.751209263299657</latitude>
+                <altitude>250</altitude>
+                <heading>41.78501378618739</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.524679926875535</longitude>
+                <latitude>-22.75015890567633</latitude>
+                <altitude>250</altitude>
+                <heading>41.932989871265704</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52124255937346</longitude>
+                <latitude>-22.746629911679157</latitude>
+                <altitude>250</altitude>
+                <heading>15.645231336904487</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.52025927514155</longitude>
+                <latitude>-22.74339188150023</latitude>
+                <altitude>250</altitude>
+                <heading>15.686942743514237</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.51933613581288</longitude>
+                <latitude>-22.740360346065234</latitude>
+                <altitude>250</altitude>
+                <heading>17.235108226944305</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.517944417265696</longitude>
+                <latitude>-22.736222760605678</latitude>
+                <altitude>250</altitude>
+                <heading>36.29068365379078</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.514569159282374</longitude>
+                <latitude>-22.73198334049581</latitude>
+                <altitude>250</altitude>
+                <heading>50.27424118981173</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.51221175899127</longitude>
+                <latitude>-22.73017652261154</latitude>
+                <altitude>250</altitude>
+                <heading>50.41338664133889</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.508587821286156</longitude>
+                <latitude>-22.727412598199443</latitude>
+                <altitude>250</altitude>
+                <heading>50.476965531346366</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.50657059412854</longitude>
+                <latitude>-22.725877554426145</latitude>
+                <altitude>250</altitude>
+                <heading>50.30654483227215</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.50300511698549</longitude>
+                <latitude>-22.72314779126179</latitude>
+                <altitude>250</altitude>
+                <heading>42.567277905135995</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.49723321940114</longitude>
+                <latitude>-22.717351109263625</latitude>
+                <altitude>250</altitude>
+                <heading>42.44382056489587</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.495650123765834</longitude>
+                <latitude>-22.715754325398304</latitude>
+                <altitude>250</altitude>
+                <heading>42.528889903789604</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.493800023675256</longitude>
+                <latitude>-22.713893756027463</latitude>
+                <altitude>250</altitude>
+                <heading>42.705458159938416</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.489884689559965</longitude>
+                <latitude>-22.70998040619974</latitude>
+                <altitude>250</altitude>
+                <heading>27.92241364794387</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.488133814680715</longitude>
+                <latitude>-22.70693276058476</latitude>
+                <altitude>250</altitude>
+                <heading>27.852370456009112</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.48546327874957</longitude>
+                <latitude>-22.702270382443032</latitude>
+                <altitude>250</altitude>
+                <heading>25.615331466019768</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.48410159717055</longitude>
+                <latitude>-22.699650271262936</latitude>
+                <altitude>250</altitude>
+                <heading>25.89887856669725</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.481722671448615</longitude>
+                <latitude>-22.6951301653996</latitude>
+                <altitude>250</altitude>
+                <heading>25.788726282681978</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47818862456073</longitude>
+                <latitude>-22.68838192670777</latitude>
+                <altitude>250</altitude>
+                <heading>11.061827307180295</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47753488459586</longitude>
+                <latitude>-22.68529669016281</latitude>
+                <altitude>250</altitude>
+                <heading>10.976680830302257</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47688408481692</longitude>
+                <latitude>-22.68220083472561</latitude>
+                <altitude>250</altitude>
+                <heading>10.939191268372156</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47641991093657</longitude>
+                <latitude>-22.679984968078013</latitude>
+                <altitude>250</altitude>
+                <heading>10.986410350242295</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.4754791277974</longitude>
+                <latitude>-22.67551350448983</latitude>
+                <altitude>250</altitude>
+                <heading>11.004409431025522</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47410645533086</longitude>
+                <latitude>-22.668999933353366</latitude>
+                <altitude>250</altitude>
+                <heading>325.60398051005706</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
+            <gx:FlyTo>
+            <gx:duration>3.0</gx:duration>
+            <gx:flyToMode>smooth</gx:flyToMode>
+            <LookAt>
+                <longitude>-43.47563470702146</longitude>
+                <latitude>-22.666940058707443</latitude>
+                <altitude>250</altitude>
+                <heading>282.8073478632401</heading>
+                <tilt>75</tilt>
+                <range>500</range>
+                <altitudeMode>relativeToGround</altitudeMode>
+            </LookAt>
+            </gx:FlyTo>
+    
+        </gx:Playlist>
+        </gx:Tour>
+    </Document>
+    </kml>
+    
